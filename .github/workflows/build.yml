@@ -25,5 +25,5 @@ jobs:
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "build-${{ github.run_number }}" project/build/libs/*.jar --title "Totem Warning #${{ github.run_number }}" --notes "Fabric 1.21.11"
+                run: gh release create "build-${{ github.run_number }}" project/build/libs/*.jar --title "Totem Warning build ${{ github.run_number }}" --notes "Fabric 1.21.11"
         
